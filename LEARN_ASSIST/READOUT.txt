@@ -1,0 +1,11 @@
+- mi az értelme
+	- szintfelmérés képzési trauma ellen
+	- nyelvtudás elfelejtése ellen figyelemfelhívás
+	- tanulási lehetőség
+
+- GDPR
+	- a személyes adatok hol meddig tárolódnak mire használódnak
+		hogy lehet töröltetni
+- teszttel kapcsolatos info
+	- 0.0.1 ! verzió; reméljük működni fog...
+	- feedback az-az visszacsatolás, építő jellegű kritika jöhet

@@ -1,0 +1,158 @@
+0:
+
+Szintfelmérő tesztek angol nyelvhez
+
+OLVASS EL:
+
+A teljes teszt megoldására maximum 2 óra áll rendelkezésre. (4 feladat van)
+Minden feladathoz betű kóddal ellátott válaszokat kell sorrendbe tenni:
+The _1_ is sitting _2_.
+A: on the bed
+B: cat
+Helyes válasz: ba (enter). [A választ szóközök nélkül lehet csak megadni.]
+A válaszok megadása után az enter lenyomásával lehet a következő feladatra átlépni.
+Nem lehet visszatérni az előző feladathoz az enter lenyomása után.
+Csak akkor lehet a következő feladatra ugrani, ha mindenhova van megadott válasz.
+
+[ Az enter lenyomásával ugorjon az első feladathoz. ]
+
+1:
+
+THEME PARK TRIP (Origo B1)
+
+Yesterday was _1_! We went on an end-of-year trip to the theme park. I _2_ so early
+because the coach picked us up from school at 8 a.m.! Not funny! Can you believe that Dan
+nearly missed the coach? Typical! He _3_ shouting and luckily the headteacher saw him
+and stopped the coach. The journey was awful – there was an accident on the
+motorway _4_, so we got to the park really late and there were already huge queues for all
+the rides. :-(
+The rides were brilliant. I went on the Xtreme, which is totally crazy! It goes so fast and
+_5_ when it stopped.
+After lunch we went on the water rides – my favourite! We got so wet and it started raining,
+too. They took a photo of us on the ride and my eyes were closed and _6_ with my mouth
+wide open. Such an embarrassing photo and then Kiara bought it and showed everyone! :-)
+
+A: was running down the street 
+B: had to get up 
+C: because we were late 
+D: I felt dizzy
+E: have to wake up 
+F: so we were in a traffic jam for ages 
+G: fantastic 
+H: I was screaming
+
+2:
+
+BRING ME SUNSHINE (ECL B1)
+
+It's late, and it's at the end of storms and floods, but summer is here again for the bank
+holiday. Millions of people went to Britain's parks and beaches this weekend to celebrate
+_1_ of dry, warm weather.
+As the temperature _2_ 28 degrees Celsius in the south-east of England, there was a
+picnic concert at Battle Abbey, a kite competition in Portsmouth, a sailing show in
+Southend-on-Sea and a historic _3_ in Bristol. Final preparations were also made for
+carnivals in London, Leeds and Silloth - one of the few places to experience rain. In
+London, _4_ a week of rainy weather finally gave way to bright sunshine, drummers in
+Hyde Park started the annual Notting Hill Carnival. The spectacular costumes, massive
+sound-systems, hundreds of stalls and fashionable parties attracted more than two million
+people to west London today.
+The sunshine, together with the three-day bank holiday weekend, _5_ traffic chaos.
+There were more than 18 million vehicles on the roads, each travelling an average of 77
+miles. Brighton, Bournemouth and Blackpool were the most common searches on the
+online _6_ as families travelled to the coast to enjoy the weather.
+The weather forecast showed yesterday that most of England and Wales had _7_ in
+August, while Scotland and Northern Ireland had a lot. There were _8_ clouds and
+regular, light showers. We did not really have a long period of calm weather in the
+summer.
+That should _9_ this week as most of the country enjoys mainly dry weather, with a bit
+of sunshine. The weather is going to stay dry although it may cool, to a maximum of 24
+degrees Celsius today and 21 degrees tomorrow The only places that will be less calm
+are the north-east of England, where it is expected _10_ , and Scotland, where more
+rain is forecast.
+
+A: all change
+B: where
+C: the return
+D: festival
+E: will show
+F: caused
+G: to be cloudy
+H: reached
+J: little rain
+K: route planner
+L: never
+M: a lot of
+
+3:
+
+MORE TIME OFF FOR STAFF IN TOUGH SCHOOLS (BME B2)
+
+Teachers in Britain's most challenging schools will be entitled to six-week paid
+sabbaticals under plans to be set out by the government this week.
+At a time of continuing concerns about serious teacher shortages, ministers hope
+they will stop disillusioned and "burnt out" teachers quitting the profession early.
+_1_ They are likely to lead to action in areas where the worst shortages
+have led to increased workloads.
+The proposals are part of a Ł92m package of measures to raise teaching
+standards through better professional development. Teachers will get more help
+early in their second or third year as part of a more clearly defined career ladder.
+The proposals were recommended to the education secretary, David Blunkett, by
+the General Teaching Council.
+_2_ However, the government has decided to limit them initially to those
+working in "challenging" schools, particularly in inner-city areas.
+Sabbaticals are an opportunity to gain pedagogic, leadership or management
+inspiration and should have a direct impact on return. Teachers would have to get
+approval for their proposed sabbatical activity in order to qualify for funding. _3_
+Overall, the package, to be announced by the school standards minister, Estelle
+Morris, at a conference on Thursday, is likely to benefit around 70,000 teachers
+over the next three years. _4_
+Nigel de Gruchy, general secretary of the second largest teaching union, the
+National Association of School Masters Union of Women Teachers, said:
+"_5_ We think this is a useful step in the right direction.."
+
+A: It will include 3,500 pounds of scholarships for around 1,000 teachers.
+B: Teachers were allowed to undertake professional development of their choice.
+C: The GTC believes all experienced teachers should have the opportunity to take
+sabbaticals.
+D: In the next few days the first results of teacher union ballots will be announced.
+E: Professional development is very important for our teaching profession.
+F: This would help to pay for a supply teacher during their absence of up to six
+weeks.
+
+4:
+
+FREED SMUGGLER HEADS TO OXFORD (BME B2)
+
+A British woman released from a 25-year jail sentence for drug smuggling in
+Thailand has been _1_ a place at Oxford University. Sandra Gregory, 35, was
+caught carrying heroin at Bangkok airport in 1993 and spent four and a half years in the Lar
+Yao prison, before being repatriated to the UK to serve out the rest of her _2_. Last
+summer she was freed after being granted a royal _3_ by the King of Thailand. Now
+Ms Gregory will take up a place in September to study geography at a college in Oxford for
+mature students. Ms Gregory said she thought she would be ‘cheeky’ and apply to Oxford,
+but did not _4_ to get a place. "I’m afraid my CV looks blotchy. I have got a criminal
+record and I am _5_ part of mainstream society so I’ll not get a place" she added.
+_6_ she did. She found that the college she had chosen takes people on their
+individual merits – it accepts a diversity of students who have something to _7_.
+She hopes to work on environmental projects after she has completed her degree course.
+" _8_ nowadays is much more different than it was when I was at school. Back then
+it was about the physical structure of the world; _9_ it’s more about environmental
+issues and our relationship with the world. That’s why I’m doing it – the environment is my
+major _10_. When I finish the course, I hope that I will be able to do something that
+makes a difference."
+
+A: but 
+B: offered
+C: concern 
+D: pardon
+E: expect 
+F: physics
+G: geography 
+H: rejected
+I: not 
+J: now 
+K: sentence
+L: offer 
+M: so
+
+5: EOF

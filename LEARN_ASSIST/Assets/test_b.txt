@@ -1,0 +1,83 @@
+Szintfelmérő tesztek angol nyelvhez
+
+OLVASS EL:
+
+A teljes teszt megoldására maximum 2 óra áll rendelkezésre. (4 feladat van)
+Minden feladathoz betű kóddal ellátott válaszokat kell sorrendbe tenni:
+The 1 is standing 2.
+A: near the door
+B: teacher
+Helyes válasz: ba (enter). [A választ szóközök nélkül lehet csak megadni.]
+A válaszok megadása után az enter lenyomásával lehet a következő feladatra átlépni.
+Nem lehet visszatérni az előző feladathoz az enter lenyomása után.
+Csak akkor lehet a következő feladatra ugrani, ha mindenhova van megadott válasz.
+
+[ Az enter lenyomásával ugorjon az első feladathoz. ]
+
+1:
+
+A TRIP TO THE COUNTRYSIDE (Origo B1)
+
+Last weekend was 1! My friends and I went for a hiking trip to the countryside. We 2 very early because we wanted to catch the first train. We almost missed it because Jake 3 behind, but luckily we ran fast enough to make it. The scenery was beautiful 4, with green hills and a clear blue sky.
+We spent the day walking along the trails and 5 by the river. Later, we stopped at a small village, where we 6 some delicious homemade food. The people were friendly and welcoming. Before heading back, we 7 to take some pictures of the sunset over the hills. The journey home was 8, as everyone was tired but happy.
+
+A: was incredible
+B: left
+C: stayed
+D: enjoying a picnic
+E: lagged
+F: everywhere
+G: tried
+H: peaceful
+I: remembered
+
+//k:abefdghi
+
+2:
+
+A MUSIC FESTIVAL (ECL B1)
+
+This weekend, thousands of people gathered at the city park for an exciting music festival. The event 1 performances by both local and international artists. Spectators 2 and danced to their favorite songs throughout the day. The food stalls were also popular, offering a variety of street food from different cultures. 3, the festival ended with a spectacular fireworks show, lighting up the night sky with colors. Everyone agreed that it was a night to 4. The atmosphere was lively, and even when it started to rain briefly, people 5 enjoying the music. Many fans 6 their favorite bands backstage, making the event even more special.
+
+A: enjoyed
+B: featured
+C: conclude
+D: remember
+E: Eventually
+F: kept
+G: met
+
+//k:baedfg
+
+3:
+
+TEACHER SHORTAGE IN SCHOOLS (BME B2)
+
+The government is planning new measures to address the growing teacher shortage in public schools. 1 is a significant concern, with many schools struggling to find qualified educators. Officials have proposed financial incentives to attract more teachers. 2, these initiatives will encourage more graduates to enter the teaching profession. However, some critics argue that 3 is not enough to solve the deeper issues of workload and career dissatisfaction. The government says further support programs will be implemented 4. There are also discussions about 5 to reduce stress among teachers, including flexible schedules and additional classroom assistance. Some teachers believe that 6 should be taken more seriously to prevent further burnout in the profession.
+
+A: The situation
+B: Simply increasing salaries
+C: over the coming months
+D: Hopefully
+E: offering mental health support
+F: long-term strategies
+
+//k:adbcfe
+
+4:
+
+NEW SCIENTIFIC DISCOVERY (BME B2)
+
+Scientists have recently made an exciting discovery in the field of medicine. A new drug, which has shown 1 results in early trials, could provide a breakthrough in the treatment of a rare disease. Researchers have been working on this drug for years, and they are hopeful that it will soon be available to patients. The team is now 2 the final phase of testing, where they will analyze its effectiveness in a larger group of patients. If successful, this treatment could 3 the lives of thousands of people worldwide. The scientific community is eager to see 4 in the next stage of research. Many experts believe that 5 could help accelerate further advancements in this area. The implications of this discovery are 6, potentially leading to more innovations in the field of medical research.
+
+A: transform
+B: promising
+C: conducting
+D: what happens
+E: government funding
+F: significant
+
+//k:bcadef
+
+5: EOF
+
